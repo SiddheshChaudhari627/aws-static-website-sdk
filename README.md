@@ -99,38 +99,6 @@ The script will:
 
 ---
 
-## 🌐 Website
-
-After enabling Static Website Hosting on the bucket, the website can be accessed using the Amazon S3 Website Endpoint.
-
----
-
-## 📸 Screenshots
-
-### Project Structure
-
-(Add screenshot)
-
----
-
-### Python Script Execution
-
-(Add screenshot)
-
----
-
-### Amazon S3 Bucket
-
-(Add screenshot)
-
----
-
-### Static Website
-
-(Add screenshot)
-
----
-
 ## 📚 Learning Outcomes
 
 Through this project I learned:
